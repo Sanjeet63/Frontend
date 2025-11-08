@@ -1,3 +1,46 @@
+# Frontend .gitignore - React Native / mobile + common patterns
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# React Native / Android / iOS build
+android/.gradle/
+android/app/build/
+android/build/
+android/*/build/
+ios/Pods/
+ios/build/
+ios/DerivedData/
+
+# Keystores and signing
+*.keystore
+*.jks
+
+# Temp / cache
+*.tmp
+tmp/
+packager-info.json
+
+# Expo
+.expo/
+
+# Editor/OS
+.DS_Store
+.vscode/
+.idea/
+*.iml
+
+# Environment
+.env
+.env.*
+
+# Misc
+*.log
+coverage/
+build/
 # OSX
 #
 .DS_Store
